@@ -1,20 +1,5 @@
 [
   {
-    "id": "https://www.fotomac.com.tr/video-haber/videoizle/trabzonspor-richarlisonu-bitirdi",
-    "title": "\"Trabzonspor Richarlison'u bitirdi\"",
-    "ts": 1795388625573
-  },
-  {
-    "id": "news-1183716",
-    "title": "Mbaye Diagne'den Amedspor'a yanıt: \"Yalancısınız\"",
-    "ts": 1795388629026
-  },
-  {
-    "id": "https://www.fotomac.com.tr/galatasaray/2026/11/22/okan-buruk-besiktas-macinda-cezali-mi-derbide-yok-mu",
-    "title": "Okan Buruk Beşiktaş maçında cezalı mı, derbide yok mu?",
-    "ts": 1795388632262
-  },
-  {
     "id": "news-1183820",
     "title": "Nuri Şahin açıkladı: \"Sezonu kapattı\"",
     "ts": 1795470650813
@@ -88,5 +73,20 @@
     "id": "https://www.fotomac.com.tr/besiktas/2026/11/27/uefadan-besiktas-macindaki-olaylarla-ilgili-aciklama-yayinladi",
     "title": "UEFA'dan Beşiktaş maçındaki olaylarla ilgili soruşturma kararı!",
     "ts": 1795807053581
+  },
+  {
+    "id": "https://www.aspor.com.tr/samsunspor/2026/11/28/genclerbirligi-galibiyetinin-ardindan-nenad-bjelica-bu-galibiyet-eminim-bize-sakinlik-kazandiracaktir",
+    "title": "Gençlerbirliği galibiyetinin ardından Nenad Bjelica: Bu galibiyet eminim bize sakinlik kazandıracaktır",
+    "ts": 1795888433487
+  },
+  {
+    "id": "https://www.aspor.com.tr/fenerbahce/2026/11/28/fenerbahceden-maltepedeki-stadyum-projesi-icin-resmi-aciklama",
+    "title": "Fenerbahçe'den Maltepe'deki stadyum projesi için resmi açıklama",
+    "ts": 1795888437072
+  },
+  {
+    "id": "https://www.fotomac.com.tr/fenerbahce/2026/11/28/fenerbahceden-yeni-stadyum-aciklamasi",
+    "title": "Fenerbahçe'den yeni stadyum açıklaması!",
+    "ts": 1795888440254
   }
 ]
