@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-1183820",
-    "title": "Nuri Şahin açıkladı: \"Sezonu kapattı\"",
-    "ts": 1795470650813
-  },
-  {
-    "id": "https://www.fotomac.com.tr/galatasaray/2026/11/23/galatasaraydan-aston-villa-maci-oncesi-gundem-olan-aslan-paylasimi",
-    "title": "Galatasaray'dan Aston Villa maçı öncesi gündem olan 'Aslan' paylaşımı!",
-    "ts": 1795470654131
-  },
-  {
-    "id": "news-1183815",
-    "title": "Fenerbahçe'ye Arsenal'den 22'lik stoper iddiası",
-    "ts": 1795470657236
-  },
-  {
     "id": "https://www.fotomac.com.tr/galatasaray/2026/11/24/galatasarayda-mario-lemina-soku-maca-devam-edemedi",
     "title": "Galatasaray'da Mario Lemina şoku! Maça devam edemedi",
     "ts": 1795552026654
@@ -88,5 +73,20 @@
     "id": "https://www.fotomac.com.tr/fenerbahce/2026/11/28/fenerbahceden-yeni-stadyum-aciklamasi",
     "title": "Fenerbahçe'den yeni stadyum açıklaması!",
     "ts": 1795888440254
+  },
+  {
+    "id": "https://www.fotomac.com.tr/futbol/2026/11/28/fernande-musleradan-emeklilik-aciklamasi",
+    "title": "Fernande Muslera'dan emeklilik açıklaması!",
+    "ts": 1795907556430
+  },
+  {
+    "id": "https://www.aspor.com.tr/futbol/2026/11/28/fernando-muslera-futbolu-birakti-galatasaray-efsanesinden-veda",
+    "title": "Fernando Muslera futbolu bıraktı! Galatasaray efsanesinden veda",
+    "ts": 1795907559694
+  },
+  {
+    "id": "news-1184481",
+    "title": "İlker Yağcıoğlu'ndan Beşiktaş-Galatasaray derbisi yorumu",
+    "ts": 1795907562788
   }
 ]
