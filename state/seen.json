@@ -1,20 +1,5 @@
 [
   {
-    "id": "https://www.fotomac.com.tr/galatasaray/2026/11/24/galatasarayda-mario-lemina-soku-maca-devam-edemedi",
-    "title": "Galatasaray'da Mario Lemina şoku! Maça devam edemedi",
-    "ts": 1795552026654
-  },
-  {
-    "id": "https://www.fotomac.com.tr/genclerbirligi/2026/11/24/genclerbirliginden-fifanin-transfer-yasagi-hakkinda-aciklama",
-    "title": "Gençlerbirliği'nden FIFA'nın transfer yasağı hakkında açıklama!",
-    "ts": 1795552030000
-  },
-  {
-    "id": "https://www.aspor.com.tr/sampiyonlar-ligi/2026/11/24/arda-turandan-emre-belozoglu-sozleri-birlikte-bircok-ilke-imza-attik",
-    "title": "Arda Turan'dan Emre Belözoğlu sözleri! \"Birlikte birçok ilke imza attık\"",
-    "ts": 1795552033117
-  },
-  {
     "id": "https://www.fotomac.com.tr/fenerbahce/2026/11/25/fenerbahcede-emre-belozoglundan-flas-kadro-aciklamasi",
     "title": "Fenerbahçe'de Emre Belözoğlu'ndan flaş kadro açıklaması!",
     "ts": 1795635707197
@@ -103,5 +88,20 @@
     "id": "news-1184615",
     "title": "Nuri Şahin: \"Fenerbahçe'yi yenmek istiyoruz\"",
     "ts": 1795976747731
+  },
+  {
+    "id": "news-1184654",
+    "title": "Derbinin 10 kader adamı!",
+    "ts": 1795998955080
+  },
+  {
+    "id": "https://www.fotomac.com.tr/fenerbahce/2026/11/29/emre-belozoglundan-gundem-olan-kerem-akturkoglu-aciklamasi",
+    "title": "Emre Belözoğlu'ndan gündem olan Kerem Aktürkoğlu açıklaması!",
+    "ts": 1795998958392
+  },
+  {
+    "id": "news-1184643",
+    "title": "Beşiktaş'ın rakibi Leverkusen, Dortmund'un yenilmezliğini bitirdi!",
+    "ts": 1795998961510
   }
 ]
