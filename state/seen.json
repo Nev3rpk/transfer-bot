@@ -1,35 +1,5 @@
 [
   {
-    "id": "https://www.fotomac.com.tr/besiktas/2026/11/26/gurcistan-polisinden-besiktas-taraftarina-skandal-mudahale",
-    "title": "Gürcistan polisinden Beşiktaş taraftarına skandal müdahale!",
-    "ts": 1795720941469
-  },
-  {
-    "id": "news-1184215",
-    "title": "Galatasaray ile Como arasında iş birliği kararı!",
-    "ts": 1795720945141
-  },
-  {
-    "id": "https://www.aspor.com.tr/besiktas/2026/11/26/besiktas-hapoel-beer-sheva-canli-uefa-avrupa-ligi-5-hafta",
-    "title": "Beşiktaş-Hapoel Beer Sheva | CANLI (UEFA Avrupa Ligi 5. hafta)",
-    "ts": 1795720948238
-  },
-  {
-    "id": "https://www.aspor.com.tr/fenerbahce/2026/11/27/uefadan-fenerbahceye-ozur-vedat-muriqiye-ozel-tesekkur-mektubu",
-    "title": "UEFA'dan Fenerbahçe'ye özür! Vedat Muriqi'ye özel teşekkür mektubu",
-    "ts": 1795807046625
-  },
-  {
-    "id": "https://www.fotomac.com.tr/video-haber/videoizle/besiktasta-onder-ozenden-galatasaray-derbisi-aciklamasi-erteleme-talebi-yapilacak-mi-izle",
-    "title": "Beşiktaş, Galatasaray derbisi için erteleme talebi yapacak mı? Önder Özen açıkladı!",
-    "ts": 1795807050327
-  },
-  {
-    "id": "https://www.fotomac.com.tr/besiktas/2026/11/27/uefadan-besiktas-macindaki-olaylarla-ilgili-aciklama-yayinladi",
-    "title": "UEFA'dan Beşiktaş maçındaki olaylarla ilgili soruşturma kararı!",
-    "ts": 1795807053581
-  },
-  {
     "id": "https://www.aspor.com.tr/samsunspor/2026/11/28/genclerbirligi-galibiyetinin-ardindan-nenad-bjelica-bu-galibiyet-eminim-bize-sakinlik-kazandiracaktir",
     "title": "Gençlerbirliği galibiyetinin ardından Nenad Bjelica: Bu galibiyet eminim bize sakinlik kazandıracaktır",
     "ts": 1795888433487
@@ -118,5 +88,20 @@
     "id": "https://www.aspor.com.tr/fenerbahce/2026/12/01/fenerbahceye-transferde-cifte-piyango-devre-arasinda",
     "title": "Fenerbahçe'ye transferde çifte piyango! Devre arasında...",
     "ts": 1796126319229
+  },
+  {
+    "id": "news-1185108",
+    "title": "Samsunspor, Trabzonspor'dan Batista Mendy ile ilgileniyor",
+    "ts": 1796301957535
+  },
+  {
+    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/03/fenerbahceden-sakatlik-aciklamasi-3-ismin-son-durumu",
+    "title": "Fenerbahçe'den sakatlık açıklaması! 3 ismin son durumu...",
+    "ts": 1796301961323
+  },
+  {
+    "id": "https://www.aspor.com.tr/fenerbahce/2026/12/03/fenerbahcede-istanbul-basaksehir-maci-oncesi-3-mujde",
+    "title": "Fenerbahçe'de İstanbul Başakşehir maçı öncesi 3 müjde!",
+    "ts": 1796301964494
   }
 ]
