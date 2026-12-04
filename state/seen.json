@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://www.aspor.com.tr/samsunspor/2026/11/28/genclerbirligi-galibiyetinin-ardindan-nenad-bjelica-bu-galibiyet-eminim-bize-sakinlik-kazandiracaktir",
-    "title": "Gençlerbirliği galibiyetinin ardından Nenad Bjelica: Bu galibiyet eminim bize sakinlik kazandıracaktır",
-    "ts": 1795888433487
-  },
-  {
-    "id": "https://www.aspor.com.tr/fenerbahce/2026/11/28/fenerbahceden-maltepedeki-stadyum-projesi-icin-resmi-aciklama",
-    "title": "Fenerbahçe'den Maltepe'deki stadyum projesi için resmi açıklama",
-    "ts": 1795888437072
-  },
-  {
-    "id": "https://www.fotomac.com.tr/fenerbahce/2026/11/28/fenerbahceden-yeni-stadyum-aciklamasi",
-    "title": "Fenerbahçe'den yeni stadyum açıklaması!",
-    "ts": 1795888440254
-  },
-  {
-    "id": "https://www.fotomac.com.tr/futbol/2026/11/28/fernande-musleradan-emeklilik-aciklamasi",
-    "title": "Fernande Muslera'dan emeklilik açıklaması!",
-    "ts": 1795907556430
-  },
-  {
-    "id": "https://www.aspor.com.tr/futbol/2026/11/28/fernando-muslera-futbolu-birakti-galatasaray-efsanesinden-veda",
-    "title": "Fernando Muslera futbolu bıraktı! Galatasaray efsanesinden veda",
-    "ts": 1795907559694
-  },
-  {
-    "id": "news-1184481",
-    "title": "İlker Yağcıoğlu'ndan Beşiktaş-Galatasaray derbisi yorumu",
-    "ts": 1795907562788
-  },
-  {
-    "id": "https://www.aspor.com.tr/fenerbahce/2026/11/29/skriniardan-erzurumspor-fk-maci-sonrasi-aciklama",
-    "title": "Skriniar'dan Erzurumspor FK maçı sonrası açıklama: Adım adım gelişmek istiyoruz!",
-    "ts": 1795976741053
-  },
-  {
-    "id": "news-1184620",
-    "title": "Fenerbahçe'de Mason Greenwood'dan harika skor katkısı!",
-    "ts": 1795976744560
-  },
-  {
-    "id": "news-1184615",
-    "title": "Nuri Şahin: \"Fenerbahçe'yi yenmek istiyoruz\"",
-    "ts": 1795976747731
-  },
-  {
     "id": "news-1184654",
     "title": "Derbinin 10 kader adamı!",
     "ts": 1795998955080
@@ -103,5 +58,20 @@
     "id": "https://www.aspor.com.tr/fenerbahce/2026/12/03/fenerbahcede-istanbul-basaksehir-maci-oncesi-3-mujde",
     "title": "Fenerbahçe'de İstanbul Başakşehir maçı öncesi 3 müjde!",
     "ts": 1796301964494
+  },
+  {
+    "id": "https://www.aspor.com.tr/galatasaray/2026/12/04/rams-parkta-penalti-karari-iste-o-pozisyon",
+    "title": "RAMS Park'ta penaltı kararı! İşte o pozisyon",
+    "ts": 1796409353756
+  },
+  {
+    "id": "https://www.fotomac.com.tr/galatasaray/2026/12/04/galatasaray-caykur-rizespor-macinda-penalti-karari",
+    "title": "Galatasaray-Çaykur Rizespor maçında penaltı kararı!",
+    "ts": 1796409357296
+  },
+  {
+    "id": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/04/galatasaray-caykur-rizespor-canli-trendyol-super-lig-14-hafta",
+    "title": "Galatasaray-Çaykur Rizespor | CANLI (Trendyol Süper Lig 14. hafta)",
+    "ts": 1796409360418
   }
 ]
