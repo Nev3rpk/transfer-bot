@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-1184654",
-    "title": "Derbinin 10 kader adamı!",
-    "ts": 1795998955080
-  },
-  {
-    "id": "https://www.fotomac.com.tr/fenerbahce/2026/11/29/emre-belozoglundan-gundem-olan-kerem-akturkoglu-aciklamasi",
-    "title": "Emre Belözoğlu'ndan gündem olan Kerem Aktürkoğlu açıklaması!",
-    "ts": 1795998958392
-  },
-  {
-    "id": "news-1184643",
-    "title": "Beşiktaş'ın rakibi Leverkusen, Dortmund'un yenilmezliğini bitirdi!",
-    "ts": 1795998961510
-  },
-  {
     "id": "news-1184807",
     "title": "Beşiktaş, acı haberi duyurdu",
     "ts": 1796079715478
@@ -73,5 +58,20 @@
     "id": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/04/galatasaray-caykur-rizespor-canli-trendyol-super-lig-14-hafta",
     "title": "Galatasaray-Çaykur Rizespor | CANLI (Trendyol Süper Lig 14. hafta)",
     "ts": 1796409360418
+  },
+  {
+    "id": "https://www.aspor.com.tr/fenerbahce/2026/12/05/aziz-yildirimdan-istanbul-basaksehir-maci-sonrasi-dikkat-ceken-hamle",
+    "title": "Aziz Yıldırım'dan İstanbul Başakşehir maçı sonrası dikkat çeken hamle!",
+    "ts": 1796495613782
+  },
+  {
+    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/05/basaksehir-fenerbahce-macinin-ardindan-gerginlik-emre-belozoglu",
+    "title": "Başakşehir-Fenerbahçe maçının ardından gerginlik! Emre Belözoğlu...",
+    "ts": 1796495617303
+  },
+  {
+    "id": "https://www.aspor.com.tr/basaksehir/2026/12/05/istanbul-basaksehir-fknin-golu-var-karariyla-iptal-edildi",
+    "title": "İstanbul Başakşehir FK'nın golü VAR kararıyla iptal edildi",
+    "ts": 1796495620480
   }
 ]
