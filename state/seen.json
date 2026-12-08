@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-1185108",
-    "title": "Samsunspor, Trabzonspor'dan Batista Mendy ile ilgileniyor",
-    "ts": 1796301957535
-  },
-  {
-    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/03/fenerbahceden-sakatlik-aciklamasi-3-ismin-son-durumu",
-    "title": "Fenerbahçe'den sakatlık açıklaması! 3 ismin son durumu...",
-    "ts": 1796301961323
-  },
-  {
-    "id": "https://www.aspor.com.tr/fenerbahce/2026/12/03/fenerbahcede-istanbul-basaksehir-maci-oncesi-3-mujde",
-    "title": "Fenerbahçe'de İstanbul Başakşehir maçı öncesi 3 müjde!",
-    "ts": 1796301964494
-  },
-  {
     "id": "https://www.aspor.com.tr/galatasaray/2026/12/04/rams-parkta-penalti-karari-iste-o-pozisyon",
     "title": "RAMS Park'ta penaltı kararı! İşte o pozisyon",
     "ts": 1796409353756
@@ -98,5 +83,20 @@
     "id": "news-1185647",
     "title": "Icardi'den 5 ülkeye ret! Transfer hedefi belli oldu",
     "ts": 1796686178284
+  },
+  {
+    "id": "news-1185807",
+    "title": "Gençlerbirliği'nde Çağdaş Atan dönemi resmen başladı!",
+    "ts": 1796765998286
+  },
+  {
+    "id": "news-1185805",
+    "title": "Galatasaray'da penaltı isyanı! Okan Buruk ve futbolculardan tepki",
+    "ts": 1796766001974
+  },
+  {
+    "id": "https://www.fotomac.com.tr/galatasaray/2026/12/08/davinson-sanchezin-pozisyonu-penalti-mi-karar-dogru-mu",
+    "title": "Davinson Sanchez'in pozisyonu penaltı mı, karar doğru mu?",
+    "ts": 1796766005122
   }
 ]
