@@ -1,35 +1,5 @@
 [
   {
-    "id": "news-1186903",
-    "title": "Samet Akaydın: \"Bunu yapmak zorundayız\"",
-    "ts": 1797450273779
-  },
-  {
-    "id": "news-1186900",
-    "title": "Thomas Reis: \"Fenerbahçe maçını konuştuk\"",
-    "ts": 1797450277093
-  },
-  {
-    "id": "https://www.aspor.com.tr/trabzonspor/2026/12/16/trabzonspor-teknik-direktoru-thomas-reis-aciklamalarda-bulunuyor-canli",
-    "title": "Trabzonspor Teknik Direktörü Thomas Reis açıklamalarda bulundu!",
-    "ts": 1797450280311
-  },
-  {
-    "id": "news-1186990",
-    "title": "Fenerbahçe'ye Brezilyalı orta saha önerisi: Breno Bidon!",
-    "ts": 1797523917127
-  },
-  {
-    "id": "news-1186988",
-    "title": "Emirhan İlkhan'dan Beşiktaş için transfer fedakarlığı!",
-    "ts": 1797523920776
-  },
-  {
-    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/17/fenerbahceye-adadan-firsat-transferi",
-    "title": "Fenerbahçe'ye Ada'dan fırsat transferi!",
-    "ts": 1797523923917
-  },
-  {
     "id": "news-1187006",
     "title": "Fenerbahçe'den Guendouzi ve Kerem Aktürkoğlu iddialarına yalanlama!",
     "ts": 1797540033560
@@ -208,5 +178,20 @@
     "id": "news-1187570",
     "title": "Beşiktaş'tan UEFA cezası iddialarına yanıt!",
     "ts": 1797881890727
+  },
+  {
+    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/22/fenerbahce-erzincanspor-macinda-kimler-yok-sakatlar-ve-kadroda-olmayan-isimler",
+    "title": "Fenerbahçe-Erzincanspor maçında kimler yok? Sakatlar ve kadroda olmayan isimler!",
+    "ts": 1797960041891
+  },
+  {
+    "id": "news-1187696",
+    "title": "Noa Lang için 20 milyon euro!",
+    "ts": 1797960042164
+  },
+  {
+    "id": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/22/basaksehir-bursaspor-canli-ziraat-turkiye-kupasi-5-eleme-turu",
+    "title": "Başakşehir-Bursaspor | CANLI (Ziraat Türkiye Kupası 5. Eleme Turu)",
+    "ts": 1797960042418
   }
 ]
