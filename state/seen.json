@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-1187006",
-    "title": "Fenerbahçe'den Guendouzi ve Kerem Aktürkoğlu iddialarına yalanlama!",
-    "ts": 1797540033560
-  },
-  {
-    "id": "https://www.aspor.com.tr/trabzonspor/2026/12/17/thomas-reis-tarih-yazabilmek-icin-onemli-bir-firsat",
-    "title": "Thomas Reis: Tarih yazabilmek için önemli bir fırsat!",
-    "ts": 1797540036999
-  },
-  {
-    "id": "https://www.fotomac.com.tr/trabzonspor/2026/12/17/thomas-reis-fenerbahce-macindan-daha-iyi-olmaliyiz",
-    "title": "Thomas Reis: Fenerbahçe maçından daha iyi olmalıyız",
-    "ts": 1797540040161
-  },
-  {
     "id": "news-1187027",
     "title": "Riera'dan Trabzonspor itirafı: \"Bizi yeterince analiz etmemiş olabilirler!\"",
     "ts": 1797552322697
@@ -193,5 +178,20 @@
     "id": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/22/basaksehir-bursaspor-canli-ziraat-turkiye-kupasi-5-eleme-turu",
     "title": "Başakşehir-Bursaspor | CANLI (Ziraat Türkiye Kupası 5. Eleme Turu)",
     "ts": 1797960042418
+  },
+  {
+    "id": "https://www.fotomac.com.tr/trabzonspor/2026/12/22/trabzonspordan-orta-saha-harekati-gurbetci-futbolcu-icin-temaslar-basladi",
+    "title": "Trabzonspor'dan orta saha harekatı! Gurbetçi futbolcu için temaslar başladı",
+    "ts": 1797977737060
+  },
+  {
+    "id": "https://www.aspor.com.tr/fenerbahce/2026/12/22/emre-belozoglundan-galatasaray-ile-puan-farki-aciklamasi",
+    "title": "Emre Belözoğlu'ndan Galatasaray ile puan farkı açıklaması!",
+    "ts": 1797977740396
+  },
+  {
+    "id": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/22/erzincanspor-galibiyetinin-ardindan-emre-belozoglundan-transfer-aciklamasi",
+    "title": "Erzincanspor galibiyetinin ardından Emre Belözoğlu'ndan transfer açıklaması",
+    "ts": 1797977743507
   }
 ]
