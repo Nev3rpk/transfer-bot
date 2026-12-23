@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-1187156",
-    "title": "Besnik Hasi'den transfer ve Orban açıklaması!",
-    "ts": 1797626470105
-  },
-  {
-    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/18/fenerbahcede-emre-belozoglundan-transfer-sozleri-onumuzdeki-gunlerde",
-    "title": "Fenerbahçe'de Emre Belözoğlu'ndan transfer sözleri: Önümüzdeki günlerde...",
-    "ts": 1797626473507
-  },
-  {
-    "id": "https://www.aspor.com.tr/fenerbahce/2026/12/18/fenerbahcede-yildiz-futbolcu-amed-sf-macinda-cezali-duruma-dustu",
-    "title": "Fenerbahçe'de yıldız futbolcu Amed SF maçında cezalı duruma düştü!",
-    "ts": 1797626476639
-  },
-  {
     "id": "news-1187167",
     "title": "Beşiktaş'ta Amir Rrahmani ile anlaşma iddiası!",
     "ts": 1797638497104
@@ -178,5 +163,20 @@
     "id": "news-1187890",
     "title": "Bjelica'dan transfer açıklaması: \"2-3 oyuncu kampa katılabilir\"",
     "ts": 1798045109199
+  },
+  {
+    "id": "news-1187934",
+    "title": "Galatasaray'da izin kararı",
+    "ts": 1798062637713
+  },
+  {
+    "id": "news-1187929",
+    "title": "İlkay Gündoğan hasretini bitirdi",
+    "ts": 1798062641057
+  },
+  {
+    "id": "https://www.aspor.com.tr/galatasaray/2026/12/23/okan-buruktan-transfer-aciklamasi-oncelikle-yabanci-kontenjaninda-yer-acmamiz-gerekiyor",
+    "title": "Okan Buruk'tan transfer açıklaması! \"Öncelikle yabancı kontenjanında yer açmamız gerekiyor\"",
+    "ts": 1798062644190
   }
 ]
