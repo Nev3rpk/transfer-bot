@@ -1,35 +1,5 @@
 [
   {
-    "id": "news-1187167",
-    "title": "Beşiktaş'ta Amir Rrahmani ile anlaşma iddiası!",
-    "ts": 1797638497104
-  },
-  {
-    "id": "CBMiqwFBVV95cUxNODE3WGRKcERyVTIxeDJ4eWNVY1RHSDNNallDTU5PVFFXTmtWTGFJWXFLRGVMbllLWnBRMlI4UzJGcmYwc1BDb1dpQXdLN2FNVExvQWtvdHoxQzJsb1pTY0o3M2laZ1VFb1JMN1lta3pwaDJ3Q3ItR1FPM1U2eE1kVWlSVk9sNUxxeFpJejdnNWl1eU1LOTFmYktMUURQWWpJZE5OTFl6QlByZnM",
-    "title": "Nevzat Dindar: \"Galatasaray'ın 1 numaralı transferi olur, Mohamed Salah'ın 4-5 ayda...\" - Haber Sarı Kırmızı",
-    "ts": 1797638500612
-  },
-  {
-    "id": "news-1187138",
-    "title": "Emre Belözoğlu: \"Trabzonspor maçı sonrası oluşan atmosferi sürdürmek istiyoruz\"",
-    "ts": 1797638503788
-  },
-  {
-    "id": "news-1187232",
-    "title": "Trabzonspor'da Richarlison için geri sayım!",
-    "ts": 1797693463606
-  },
-  {
-    "id": "https://www.aspor.com.tr/fenerbahce/2026/12/19/fenerbahcede-aziz-yildirim-kesenin-agzini-aciyor-sambaci-yildiz-icin-rekor-teklif",
-    "title": "Fenerbahçe'de Aziz Yıldırım kesenin ağzını açıyor! Sambacı yıldız için rekor teklif",
-    "ts": 1797693467260
-  },
-  {
-    "id": "news-1187226",
-    "title": "Beşiktaş, Zhegrova ile el sıkıştı!",
-    "ts": 1797693470394
-  },
-  {
     "id": "https://www.aspor.com.tr/galatasaray/2026/12/19/galatasarayda-okan-buruktan-transfer-sozleri",
     "title": "Galatasaray'da Okan Buruk'tan transfer sözleri!",
     "ts": 1797707533199
@@ -178,5 +148,20 @@
     "id": "https://www.aspor.com.tr/galatasaray/2026/12/23/okan-buruktan-transfer-aciklamasi-oncelikle-yabanci-kontenjaninda-yer-acmamiz-gerekiyor",
     "title": "Okan Buruk'tan transfer açıklaması! \"Öncelikle yabancı kontenjanında yer açmamız gerekiyor\"",
     "ts": 1798062644190
+  },
+  {
+    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/24/fenerbahce-ayriligi-kapa-bildirdi",
+    "title": "Fenerbahçe ayrılığı KAP'a bildirdi!",
+    "ts": 1798131472479
+  },
+  {
+    "id": "https://www.aspor.com.tr/fenerbahce/2026/12/24/fenerbahceden-resmi-istifa-aciklamasi-kapa-bildirildi",
+    "title": "Fenerbahçe'den resmi istifa açıklaması! KAP'a bildirildi",
+    "ts": 1798131475940
+  },
+  {
+    "id": "https://www.fotomac.com.tr/trabzonspor/2026/12/24/thomas-reistan-richarlison-transferi-hakkinda-aciklama",
+    "title": "Thomas Reis'tan Richarlison transferi hakkında açıklama",
+    "ts": 1798131479188
   }
 ]
