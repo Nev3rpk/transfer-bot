@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-1187425",
-    "title": "Beşiktaş'tan son 6 sezonun en iyi performansı!",
-    "ts": 1797795020066
-  },
-  {
-    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/20/fenerbahcede-flas-ayrilik-greenwoodun-yerine-transfer-edecekler",
-    "title": "Fenerbahçe'de flaş ayrılık! Greenwood'un yerine transfer edecekler",
-    "ts": 1797795023441
-  },
-  {
-    "id": "https://www.fotomac.com.tr/besiktas/2026/12/20/besiktasta-mustafa-hekimoglu-gelismesi-yeni-takimi",
-    "title": "Beşiktaş'ta Mustafa Hekimoğlu gelişmesi! Yeni takımı...",
-    "ts": 1797795026548
-  },
-  {
     "id": "news-1187449",
     "title": "Vitor Pereira, yeniden Premier Lig'e dönüyor!",
     "ts": 1797807564019
@@ -148,5 +133,20 @@
     "id": "news-1188361",
     "title": "Beşiktaş ile anılan Willock'a Liverpool kancası!",
     "ts": 1798217912643
+  },
+  {
+    "id": "https://www.fotomac.com.tr/galatasaray/2026/12/25/folarin-balogun-galatasaray-formasini-giydi-iste-o-paylasim",
+    "title": "Folarin Balogun, Galatasaray formasını giydi! İşte o paylaşım",
+    "ts": 1798235459637
+  },
+  {
+    "id": "https://www.aspor.com.tr/galatasaray/2026/12/25/balogundan-galatasaray-taraftarlarini-heyecanlandiran-paylasim",
+    "title": "Balogun'dan Galatasaray taraftarlarını heyecanlandıran paylaşım",
+    "ts": 1798235462926
+  },
+  {
+    "id": "news-1188415",
+    "title": "Oli McBurnie'den Fenerbahçe itirafı!",
+    "ts": 1798235466026
   }
 ]
