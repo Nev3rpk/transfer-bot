@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-1188176",
-    "title": "Rafael Leao'nun babasından 2 milyon euroluk dava iddiası!",
-    "ts": 1798149052812
-  },
-  {
-    "id": "news-1188165",
-    "title": "Hakan Şapçı: \"Beşiktaş Türkiye'nin en formda takımı!\"",
-    "ts": 1798149056092
-  },
-  {
-    "id": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/24/eskisehirspor-galibiyetinin-ardindan-vincenzo-italianodan-transfer-aciklamasi",
-    "title": "Eskişehirspor galibiyetinin ardından Vincenzo Italiano'dan transfer açıklaması",
-    "ts": 1798149059189
-  },
-  {
     "id": "https://www.fotomac.com.tr/galatasaray/2026/12/25/aleksey-batrakova-transfer-engeli-menajeri-resmen-acikladi",
     "title": "Aleksey Batrakov'a transfer engeli! Menajeri resmen açıkladı",
     "ts": 1798217905938
@@ -148,5 +133,20 @@
     "id": "https://www.aspor.com.tr/besiktas/2026/12/29/besiktasta-anis-hadj-moussa-transferinde-pazarlik-suruyor-iste-yeni-teklif",
     "title": "Beşiktaş'ta Anis Hadj Moussa transferinde pazarlık sürüyor! İşte yeni teklif",
     "ts": 1798565942710
+  },
+  {
+    "id": "https://www.aspor.com.tr/eyupspor/2026/12/29/eyupsporda-sportif-direktorluge-zafer-turan-getirildi",
+    "title": "Eyüpspor'da sportif direktörlüğe Zafer Turan getirildi",
+    "ts": 1798585112888
+  },
+  {
+    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/29/fenerbahceden-transfer-icin-flas-aciklama",
+    "title": "Fenerbahçe'den resmi transfer açıklaması! \"Yurt içi ve dışındaki kulüpler...\"",
+    "ts": 1798585116429
+  },
+  {
+    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/29/acun-ilicali-acikladi-fenerbahce-baskanligina-aday-olacak-mi",
+    "title": "Acun Ilıcalı açıkladı! Fenerbahçe başkanlığına aday olacak mı?",
+    "ts": 1798585119605
   }
 ]
