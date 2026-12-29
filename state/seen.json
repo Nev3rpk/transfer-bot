@@ -1,35 +1,5 @@
 [
   {
-    "id": "news-1187934",
-    "title": "Galatasaray'da izin kararı",
-    "ts": 1798062637713
-  },
-  {
-    "id": "news-1187929",
-    "title": "İlkay Gündoğan hasretini bitirdi",
-    "ts": 1798062641057
-  },
-  {
-    "id": "https://www.aspor.com.tr/galatasaray/2026/12/23/okan-buruktan-transfer-aciklamasi-oncelikle-yabanci-kontenjaninda-yer-acmamiz-gerekiyor",
-    "title": "Okan Buruk'tan transfer açıklaması! \"Öncelikle yabancı kontenjanında yer açmamız gerekiyor\"",
-    "ts": 1798062644190
-  },
-  {
-    "id": "https://www.fotomac.com.tr/fenerbahce/2026/12/24/fenerbahce-ayriligi-kapa-bildirdi",
-    "title": "Fenerbahçe ayrılığı KAP'a bildirdi!",
-    "ts": 1798131472479
-  },
-  {
-    "id": "https://www.aspor.com.tr/fenerbahce/2026/12/24/fenerbahceden-resmi-istifa-aciklamasi-kapa-bildirildi",
-    "title": "Fenerbahçe'den resmi istifa açıklaması! KAP'a bildirildi",
-    "ts": 1798131475940
-  },
-  {
-    "id": "https://www.fotomac.com.tr/trabzonspor/2026/12/24/thomas-reistan-richarlison-transferi-hakkinda-aciklama",
-    "title": "Thomas Reis'tan Richarlison transferi hakkında açıklama",
-    "ts": 1798131479188
-  },
-  {
     "id": "news-1188176",
     "title": "Rafael Leao'nun babasından 2 milyon euroluk dava iddiası!",
     "ts": 1798149052812
@@ -163,5 +133,20 @@
     "id": "https://www.fotomac.com.tr/trabzonspor/2026/12/28/metehan-mimaroglu-trabzonspordan-ayrildi",
     "title": "Metehan Mimaroğlu Trabzonspor'dan ayrıldı!",
     "ts": 1798489879099
+  },
+  {
+    "id": "https://www.aspor.com.tr/galatasaray/2026/12/29/galatasaraydan-roland-sallai-karari-premier-ligden-gelen-teklife-yanit",
+    "title": "Galatasaray'dan Roland Sallai kararı! Premier Lig'den gelen teklife yanıt...",
+    "ts": 1798565935906
+  },
+  {
+    "id": "https://www.fotomac.com.tr/besiktas/2026/12/29/feyenoord-reddetti-besiktas-rakam-yukseltti-iste-kartalin-yeni-teklifi",
+    "title": "Feyenoord reddetti Beşiktaş rakam yükseltti! İşte Kartal'ın yeni teklifi",
+    "ts": 1798565939452
+  },
+  {
+    "id": "https://www.aspor.com.tr/besiktas/2026/12/29/besiktasta-anis-hadj-moussa-transferinde-pazarlik-suruyor-iste-yeni-teklif",
+    "title": "Beşiktaş'ta Anis Hadj Moussa transferinde pazarlık sürüyor! İşte yeni teklif",
+    "ts": 1798565942710
   }
 ]
