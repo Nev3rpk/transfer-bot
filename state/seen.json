@@ -1,20 +1,5 @@
 [
   {
-    "id": "https://www.aspor.com.tr/tff-birinci-lig/2026/12/26/metro-holding-kayserispor-omer-erdogan-ile-anlasti",
-    "title": "Metro Holding Kayserispor Ömer Erdoğan ile anlaştı",
-    "ts": 1798315081207
-  },
-  {
-    "id": "news-1188627",
-    "title": "Galatasaray'dan Paul Onuachu hamlesi!",
-    "ts": 1798315084530
-  },
-  {
-    "id": "https://www.aspor.com.tr/trabzonspor/2026/12/26/trabzonspordan-muhammed-salah-paylasimi",
-    "title": "Trabzonspor'dan Muhammed Salah paylaşımı",
-    "ts": 1798315087635
-  },
-  {
     "id": "https://www.aspor.com.tr/fenerbahce/2026/12/26/fenerbahceden-romulo-hamlesi-golcu-transferinde-tanidik-isim-gundemde",
     "title": "Fenerbahçe'den Romulo hamlesi! Golcü transferinde tanıdık isim gündemde",
     "ts": 1798327522597
@@ -148,5 +133,20 @@
     "id": "https://www.fotomac.com.tr/galatasaray/2026/12/31/galatasaraydan-besiktasin-eski-forvetine-kanca",
     "title": "Galatasaray'dan Beşiktaş'ın eski forvetine kanca!",
     "ts": 1798738761182
+  },
+  {
+    "id": "https://www.aspor.com.tr/futbol/2026/12/31/super-lig-ekiplerinin-gundemindeki-endrickten-kotu-haber-5-ay-sahalardan-uzak-kalabilir",
+    "title": "Süper Lig ekiplerinin gündemindeki Endrick'ten kötü haber! 5 ay sahalardan uzak kalabilir",
+    "ts": 1798758068348
+  },
+  {
+    "id": "https://www.aspor.com.tr/futbol/2026/12/31/besiktas-ve-fenerbahcenin-transfer-rotasi-italya-bolognadan-iki-yildiz-gundemde",
+    "title": "Beşiktaş ve Fenerbahçe'nin transfer rotası İtalya! Bologna'dan iki yıldız gündemde",
+    "ts": 1798758071845
+  },
+  {
+    "id": "https://www.aspor.com.tr/besiktas/2026/12/31/schalke-04-vaclav-cerny-icin-devrede-iste-cek-futbolcunun-besiktastan-talebi",
+    "title": "Schalke 04, Vaclav Cerny için devrede! İşte Çek futbolcunun Beşiktaş'tan talebi",
+    "ts": 1798758074998
   }
 ]
