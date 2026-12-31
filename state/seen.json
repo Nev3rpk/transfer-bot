@@ -1,20 +1,5 @@
 [
   {
-    "id": "news-1188613",
-    "title": "Hadj Moussa'dan Beşiktaş taraftarını heyecanlandıran beğeni!",
-    "ts": 1798300730436
-  },
-  {
-    "id": "news-1188612",
-    "title": "Kayserispor'da 4 yıl sonra yeniden Ömer Erdoğan sesleri!",
-    "ts": 1798300733929
-  },
-  {
-    "id": "https://www.aspor.com.tr/fenerbahce/2026/12/26/fenerbahceden-60-milyon-euroluk-transfer-bombasi-iki-yildiz-icin-harekete-gecildi",
-    "title": "Fenerbahçe'den 60 milyon euroluk transfer bombası! İki yıldız için harekete geçildi",
-    "ts": 1798300737106
-  },
-  {
     "id": "https://www.aspor.com.tr/tff-birinci-lig/2026/12/26/metro-holding-kayserispor-omer-erdogan-ile-anlasti",
     "title": "Metro Holding Kayserispor Ömer Erdoğan ile anlaştı",
     "ts": 1798315081207
@@ -148,5 +133,20 @@
     "id": "news-1189468",
     "title": "Beşiktaş, Lille'den Alexsandro'yu gündemine aldı!",
     "ts": 1798671093685
+  },
+  {
+    "id": "news-1189655",
+    "title": "Beşiktaş'tan Riccardo Orsolini hamlesi!",
+    "ts": 1798738754250
+  },
+  {
+    "id": "news-1189648",
+    "title": "Fenerbahçe'den Bologna'ya transfer yoklaması: Nicolo Cambiaghi",
+    "ts": 1798738758002
+  },
+  {
+    "id": "https://www.fotomac.com.tr/galatasaray/2026/12/31/galatasaraydan-besiktasin-eski-forvetine-kanca",
+    "title": "Galatasaray'dan Beşiktaş'ın eski forvetine kanca!",
+    "ts": 1798738761182
   }
 ]
